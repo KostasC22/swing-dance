@@ -15,7 +15,7 @@ Count the step starts on within the 8-count. `8` = pickup on the last beat of th
 | JAZZ STEPS       | Break A Leg              | 8?            | Big Apple sheet (Marvin) lists heel-step-step, no counts                                                                                        |
 | JAZZ STEPS       | Breeze In The Knees      | 1?            | Big Apple sheet (Marvin): knees in on the beat, out between beats                                                                               |
 | JAZZ STEPS       | Cake Walk                | 1             | Lindy in the Park tutorial: '5 6 7 8 and 1' (& pickup, kick lands on 1)                                                                         |
-| JAZZ STEPS       | Camel Walk               | 1?            | no written count found - check on video                                                                                                         |
+| JAZZ STEPS       | Camel Walk               | 1             | Checked on video by Kostas: Dom & Nora (SwingAUT) Camel walk recap                                                                              |
 | JAZZ STEPS       | Crawls                   | 1?            | no written count found - check on video                                                                                                         |
 | JAZZ STEPS       | Crazy Legs               | 1             | lurklurk (Charleston Crazy Legs)                                                                                                                |
 | JAZZ STEPS       | Corkscrew                | 1?            | no written count found - check on video                                                                                                         |
@@ -126,3 +126,4 @@ Count the step starts on within the 8-count. `8` = pickup on the last beat of th
 - Laura Glaess, Jig Walks: https://www.youtube.com/watch?v=LuejuzpIkhk
 - thebackofjazz glossary (Black Bottom): https://thebackofjazz.wordpress.com/the-glossary/
 - Lindy Collection (index of tutorial clips per step): https://www.lindycollection.com/solo_jazz/
+- Dom & Nora (SwingAUT), Camel walk recap: https://www.youtube.com/watch?v=a_TJULhLyg4
